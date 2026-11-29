@@ -1,0 +1,5 @@
+/* Design tokens: colors and fonts */
+:root{--bg:#f5f7fa;--surface:#fff;--fg:#10233d;--muted:#52657d;--line:#d9e1eb;--accent:#0b7a70;--gold:#8a6a08;--deep:#0f2a47;--on-deep:#f2f6fb;--deep-muted:#aebfd4;--deep-key:#e6bf45;--deep-str:#6fd6c8;--btn-fg:#fff;
+--display:'Space Grotesk',system-ui,sans-serif;--body:Inter,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081321;--surface:#0e1f34;--fg:#e8eef7;--muted:#9db0c8;--line:#213752;--accent:#4fcbbb;--gold:#e6bf45;--deep:#122a47;--btn-fg:#05231f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#081321;--surface:#0e1f34;--fg:#e8eef7;--muted:#9db0c8;--line:#213752;--accent:#4fcbbb;--gold:#e6bf45;--deep:#122a47;--btn-fg:#05231f;color-scheme:dark}

@@ -1,0 +1,7 @@
+/* Top bar and navigation */
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;flex-wrap:wrap}
+.logo{font:700 18px var(--display);text-decoration:none}.logo span{color:var(--accent)}
+nav{display:flex;gap:22px;font-size:14px;font-weight:500}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--fg)}
+button{font:600 13px var(--body);cursor:pointer;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:7px 12px}
+button:hover{border-color:var(--accent)}

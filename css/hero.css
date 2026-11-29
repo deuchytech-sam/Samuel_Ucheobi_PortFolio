@@ -1,0 +1,17 @@
+/* Hero, buttons, code card and stats */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-block:72px}
+.hero>*{min-width:0}
+.role{font:500 14px var(--mono);color:var(--accent);margin:0 0 14px}
+h1{font-size:clamp(40px,7vw,70px);letter-spacing:-.025em}
+.lead{font-size:18px;color:var(--muted);max-width:56ch;margin:22px 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:8px;border:1.5px solid var(--accent)}
+.btn.solid{background:var(--accent);color:var(--btn-fg)}
+.code{background:var(--deep);color:var(--on-deep);border-radius:14px;font:400 13.5px/1.9 var(--mono);box-shadow:0 24px 50px -24px rgba(5,20,40,.55);overflow:hidden}
+.code .file{padding:10px 20px;border-bottom:1px solid rgba(255,255,255,.12);color:var(--deep-muted);font-size:12px}
+.code pre{margin:0;padding:18px 20px;overflow-x:auto;font:inherit}
+.k{color:var(--deep-key)}.s{color:var(--deep-str)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);background:var(--surface)}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.stats{background:none;border:0;gap:16px;padding-block:26px}
+.stat b{display:block;font:700 34px var(--display);color:var(--gold);font-variant-numeric:tabular-nums}.stat span{font-size:14px;color:var(--muted)}

@@ -1,0 +1,8 @@
+/* Contact band and footer */
+.contact{background:var(--deep);color:var(--on-deep)}
+.contact h2{max-width:18ch}.contact .intro{color:var(--deep-muted)}
+.lines{display:grid;gap:0;margin:0}
+.line{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:16px;align-items:center;padding-block:15px;border-top:1px solid rgba(255,255,255,.16)}
+.line span{color:var(--deep-muted);font-size:13px}.line a{overflow-wrap:anywhere;font-weight:500}
+.contact button{background:transparent;color:var(--on-deep);border-color:rgba(255,255,255,.35)}
+footer{padding-block:26px;font-size:13px;color:var(--muted)}
