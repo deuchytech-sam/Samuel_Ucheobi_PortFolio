@@ -31,7 +31,7 @@ Personal portfolio website of **Samuel U. Ucheobi**, a Software Engineer in Kano
 You need Git, plus Python 3 or any other local web server.
 
 ```bash
-git clone https://github.com/deuchytech-sam/portfolio.git
+git clone https://deuchytech-sam.github.io/Samuel_Ucheobi_PortFolio/
 cd portfolio
 python -m http.server 8000
 ```
@@ -89,7 +89,7 @@ Keep the stylesheets linked in the order used in `index.html`, because later fil
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select `main` and `/ (root)`, then click **Save**.
 
-The site will be published at `https://deuchytech-sam.github.io/portfolio/`.
+The site will be published at `https://deuchytech-sam.github.io/Samuel_Ucheobi_PortFolio/`.
 
 ## Contact
 
